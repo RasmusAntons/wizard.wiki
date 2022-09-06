@@ -1,5 +1,8 @@
 # wizard ![<3](https://cdn.discordapp.com/attachments/607727243346837525/937686164104691743/wizard.png) Documentation
-Created for web-puzzle communities, wizard is a bot for managing automatic channel access on Discord.
+
+* Admin UI
+* Leaderboards
+* Linking your puzzle to enigmatics.org
 
 ## Admin UI
 The interface allows puzzle creators to configure the bot using an interactive flowchart with draggable elements.
