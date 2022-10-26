@@ -52,3 +52,7 @@ The `sync` button synchronises the discord server. If there are unsaved changes,
 - For each linked channel, everyone is denied read permission with an exception for the roles of the level and its child levels.
 - If a level has a parent level every user that has reached that level is immediately given its role.
 
+# Impoting and Exporting
+These buttons allow you to import and export json files containing all data such as the UI data and player data.
+
+![import-popup](https://cdn.discordapp.com/attachments/513014307978739714/1034680601808211988/unknown.png)
