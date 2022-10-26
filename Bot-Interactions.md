@@ -12,4 +12,4 @@ The bot provides seven user commands:
 # /setprogress
 `[ADMIN]` Marks a level as either solved or reached, as well as all of its prerequisites as solved for a specific user.
 # /resetuser
-`[ADMIN]` Resets all of a user's progress.
+`[ADMIN]` Deletes a user from the database, essentially resetting all of their progress.
