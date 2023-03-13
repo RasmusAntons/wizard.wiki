@@ -6,6 +6,14 @@ I'll describe the setup and maybe link the video
 The repository now contains a Dockerfile and a docker-compose.yml to run wizard as a container.
 The guild id, access key and bot token need to be provided as environment variables at the first run, other settings can be set in the admin ui afterwards.
 
+#### commands to build and push image on release
+```bash
+podman build -t docker.io/owlbot/wizard:1.0.6 -t docker.io/owlbot/wizard:latest .
+podman login
+podman push docker.io/owlbot/wizard:1.0.6
+podman push docker.io/owlbot/wizard:latest
+```
+
 ## Running the docker image directly
 The following command can be used to run the current version of wizard in podman, running it in docker should be analogous. The `-p` option maps port 80 of the container to port 8000 on the host machine. The `-v` option mounts a `data` directory into the container, the `DATABASE_URL` environment variable tells it to open the database in that directory.
 ```bash
